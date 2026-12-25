@@ -24,4 +24,4 @@ App Store-listing (Support URL).
 
 ## Bijwerken
 Pas `index.html` aan, update de datum, commit + push. Pages publiceert automatisch.
-De bron-tekst staat ook in `Weighted/PRIVACY.md` (houd ze gelijk).
+Dit bestand is de enige bron. `Weighted/PRIVACY.md` liep achter; leun daar niet op.

@@ -3,96 +3,239 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — Weighted</title>
-  <meta name="description" content="Privacy policy for Weighted, the streetlifting strength logger. Your data is private to your account and never sold or shared." />
+  <title>Privacy Policy | Weighted</title>
+  <meta name="description" content="What the Weighted app stores, what stays private to you, and what other people can see if you choose to share it." />
+  <meta name="theme-color" content="#0e1113" />
+  <link rel="icon" href="logo.png" />
   <style>
     :root {
-      --bg: #000000;
-      --card: #0c0c0e;
-      --text: #e6e6e6;
-      --muted: #9aa0a6;
-      --accent: #cfd6dd;
-      --line: #1c1c20;
+      --ink: #0e1113;
+      --paper: #f7f7f5;
+      --chalk: #eef1f0;
+      --mute: #5c5a55;
+      --line: #dcdcd7;
     }
     * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
     body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 56px 22px 96px; }
-    .brand {
-      display: inline-flex; align-items: center; justify-content: center;
-      width: 64px; height: 64px; border-radius: 15px; overflow: hidden;
-      background: #000; border: 1px solid var(--line);
-      margin-bottom: 22px;
+    a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+
+    .top { background: var(--ink); color: var(--chalk); }
+    .top__in, .page { max-width: 1040px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+    .top__in { padding-top: 28px; padding-bottom: 40px; }
+    .word { display: inline-block; font-size: 27px; line-height: 1; font-weight: 700; letter-spacing: -0.03em; text-decoration: none; white-space: nowrap; }
+    .word svg { height: 0.74em; width: auto; margin-right: 0.035em; position: relative; top: 0.012em; }
+    h1 { margin: 64px 0 12px; font-size: 44px; line-height: 1.05; font-weight: 700; letter-spacing: -0.03em; }
+    .date { margin: 0; color: #b9c0c1; }
+
+    .page { padding-top: 40px; padding-bottom: 72px; }
+    .text { max-width: 640px; }
+    p { margin: 0 0 16px; }
+    h2 { margin: 0 0 16px; font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; }
+    h3 { margin: 32px 0 8px; font-size: 18px; line-height: 1.35; font-weight: 650; letter-spacing: -0.01em; }
+    section { margin-top: 64px; scroll-margin-top: 24px; }
+    .lead { font-size: 20px; line-height: 1.5; letter-spacing: -0.01em; }
+    ul { margin: 0 0 16px; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    li::marker { color: var(--mute); }
+
+    .toc { margin-top: 40px; }
+    .toc h2 { font-size: 18px; margin-bottom: 8px; letter-spacing: -0.01em; }
+    .toc ol { list-style: none; margin: 0; padding: 0; }
+    .toc li { margin: 0; border-top: 1px solid var(--line); }
+    .toc li:last-child { border-bottom: 1px solid var(--line); }
+    .toc a { display: block; padding: 10px 0; text-decoration: none; }
+    .toc a:hover { text-decoration: underline; }
+
+    dl { margin: 24px 0 0; border-bottom: 1px solid var(--line); }
+    dl div { display: grid; grid-template-columns: 2fr 3fr; gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); line-height: 1.45; }
+    dt { font-weight: 600; }
+    dd { margin: 0; }
+
+    footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--mute); font-size: 15px; }
+
+    @media (min-width: 960px) {
+      .top__in { padding-top: 36px; padding-bottom: 64px; }
+      .word { font-size: 30px; }
+      h1 { margin-top: 96px; font-size: 64px; }
+      .page { display: grid; grid-template-columns: 240px 640px; justify-content: space-between; padding-top: 64px; }
+      .toc { margin: 0; position: sticky; top: 40px; align-self: start; font-size: 15px; line-height: 1.4; grid-area: 1 / 1 / 3 / 2; }
+      .toc h2 { font-size: 15px; }
+      .toc li, .toc li:last-child { border: 0; }
+      .toc a { padding: 6px 0; }
+      .text { grid-column: 2; }
+      .text--start { grid-row: 1; }
+      .text--body { grid-row: 2; }
     }
-    .brand img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    h1 { font-size: 30px; margin: 0 0 4px; letter-spacing: -0.5px; }
-    .updated { color: var(--muted); font-size: 14px; margin: 0 0 32px; }
-    h2 { font-size: 19px; margin: 36px 0 8px; }
-    p { margin: 0 0 14px; }
-    a { color: #8fc9ff; }
-    strong { color: #fff; }
-    .lead { color: var(--text); font-size: 17px; }
-    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print { .top { background: none; color: var(--ink); } .toc { display: none; } }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <div class="brand"><img src="logo.png" alt="Weighted logo" /></div>
-    <h1>Privacy Policy — Weighted</h1>
-    <p class="updated">Last updated: 26 December 2026</p>
+  <header class="top">
+    <div class="top__in">
+      <a class="word" href="https://weightedapp.com" aria-label="Weighted"><svg viewBox="0 0 568 354" aria-hidden="true"><path fill="currentColor" d="M 141 0 L 147 0 L 152 4 L 159 26 L 171 86 L 178 142 L 185 163 L 198 124 L 198 113 L 208 77 L 223 36 L 229 29 L 236 26 L 366 26 L 372 38 L 388 117 L 395 138 L 401 182 L 405 173 L 412 117 L 431 25 L 440 1 L 471 0 L 502 10 L 534 14 L 564 23 L 567 39 L 555 83 L 545 142 L 491 345 L 483 353 L 328 353 L 287 207 L 280 192 L 240 337 L 234 350 L 229 353 L 91 353 L 75 350 L 70 341 L 21 135 L 10 104 L 9 77 L 0 39 L 0 26 L 10 20 L 60 16 L 140 1 Z"/></svg>eighted</a>
+      <h1>Privacy Policy</h1>
+      <p class="date">Last updated: 26 December 2026</p>
+    </div>
+  </header>
 
-    <p class="lead">Weighted (&ldquo;the app&rdquo;) is a strength-training logger for streetlifting. This policy explains what data the app handles, what stays private to you, and what other people can see if you choose to share it.</p>
+  <main class="page">
+    <div class="text text--start">
+      <p class="lead">Weighted is a training log for streetlifting. This policy explains what the app stores, what stays private to you, and what other people can see if you choose to share it.</p>
 
-    <h2>Your training data</h2>
-    <p><strong>Your training log is private to you.</strong> Your training data (workouts, sets, exercises, bodyweight entries, personal records, templates, and profile details such as your weight and height) is stored on your device using on-device storage (SQLite). If you have an account, it is also synced securely to your own private account, so you do not lose it if you reinstall or change your phone. Without an account it stays on your device only. It is stored by <strong>Supabase</strong>, our backend provider, on its servers, protected by per-user access controls so that other users cannot read or change it. The only things other users can see are listed under &ldquo;Rankings, friends and your profile&rdquo; below. We never sell or share your training data, and it is never used for marketing, advertising or tracking. Supabase processes it under <a href="https://supabase.com/privacy">Supabase&rsquo;s Privacy Policy</a>. Your profile photo is part of your account and is stored with it; images you attach to your own exercises are not uploaded and stay on your device (see Photos below).</p>
+      <h3>In short</h3>
+      <ul>
+        <li>Your training log is private to you. What other people can see is <a href="#others">listed below</a>.</li>
+        <li>You can use the app without an account. Your log then stays on your device.</li>
+        <li>Rankings are off until you join, and they do not show your bodyweight or the weight you lifted.</li>
+        <li>We don’t sell or share your training data, show ads, or track you across other apps or websites.</li>
+        <li>You can delete your account in the app at any time.</li>
+      </ul>
 
-    <h2>Your account</h2>
-    <p>You can use Weighted without an account: choose &ldquo;Continue without account&rdquo; and the app works on your device and your training data is not stored on our servers (the anonymous analytics and crash reports described below still apply). An account is needed to back up your data, keep it across reinstalls, and join Rankings. When you sign up we collect your <strong>email address</strong> and a username; if you use Sign in with Apple, we receive the email or private relay address Apple provides. This account information is stored by <strong>Supabase</strong>, our authentication provider, on its servers, and is used to sign you in, to identify your account and, for your username only, to show who you are to other users &mdash; not for marketing, advertising or tracking. Supabase processes it under <a href="https://supabase.com/privacy">Supabase&rsquo;s Privacy Policy</a>. You can delete your account in the app at any time (see Data deletion below).</p>
+    </div>
 
-    <h2>Rankings, friends and your profile</h2>
-    <p>This part applies only if you have an account. Other users must be signed in to Weighted to see any of it.</p>
-    <p><strong>Your username</strong> can be found by other users who search for it. A search result, a friend request and your profile page also show how many weeks in a row you have trained.</p>
-    <p><strong>Rankings</strong> are off until you join. When you join, other users see your username, your weight class, your weekly streak, and your best result in each ranked lift as a multiple of your bodyweight, with its date and whether it was logged live in the app. If you add a link to a video of a lift, they see that link too. The ring around your picture is shown unless you switch it off, and your profile photo is hidden from people who are not your friends unless you switch it on. We store the weight you lifted and your bodyweight to work out the ranking, but we do not show either of them to other users. You can leave at any time in Settings, and your lifts are then removed from Rankings.</p>
-    <p><strong>Friends</strong> are mutual: someone sends a request and the other person accepts it. We store who sent the request and whether it was accepted. Friends can always see your profile photo.</p>
-    <p><strong>Your profile</strong> shows your weight class, your lifts in Rankings and your number of workouts. By default only friends can see these. In Settings you can change that to everyone or nobody, and you can switch the number of workouts off. You can also choose to share the date you started and your ten most recent workouts (date, number of sets and duration). Those two are off until you turn them on. Workout names are never shared.</p>
-    <p><strong>Blocking and reporting.</strong> You can block or report another user. We store who you blocked. A report contains the reason, who made it, and the username and photo address of the person reported, so that we can look into it.</p>
+    <nav class="toc" aria-labelledby="toc-h">
+      <h2 id="toc-h">Contents</h2>
+      <ol>
+        <li><a href="#log">Your training log</a></li>
+        <li><a href="#account">Your account</a></li>
+        <li><a href="#others">Rankings, friends and your profile</a></li>
+        <li><a href="#photos">Photos</a></li>
+        <li><a href="#subscription">Subscription</a></li>
+        <li><a href="#usage">Usage data</a></li>
+        <li><a href="#crashes">Crash reports</a></li>
+        <li><a href="#companies">Companies we work with</a></li>
+        <li><a href="#deletion">Deleting your data</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#changes">Changes and contact</a></li>
+      </ol>
+    </nav>
 
-    <h2>Photos</h2>
-    <p>The app accesses your photo library only when you choose to pick an image, and only the image you pick.</p>
-    <p><strong>Your profile photo</strong> is uploaded to your account so that it follows you to a new phone. It is held in <strong>Supabase</strong> Storage in a folder tied to your user ID, and only you can change or remove it. The address of that file is not guessable, but it is reachable by anyone who has it, so treat your profile photo as something you have published rather than something private. Who sees it inside the app is described above. Deleting your account deletes the photo along with it.</p>
-    <p><strong>Images you attach to your own exercises</strong> are different: they stay on your device and are never uploaded.</p>
+    <div class="text text--body">
+      <section id="log">
+        <h2>Your training log</h2>
+        <p>Your training data is private to you. That covers your workouts, sets, exercises, bodyweight entries, personal records and templates, and profile details such as your weight and height.</p>
+        <p>The app keeps all of this in a database on your device (SQLite). If you have an account, it also syncs securely to your own private account, so you don’t lose it when you reinstall the app or change phones. Without an account it stays on your device only.</p>
+        <p>The synced copy is stored by Supabase, our backend provider. Access is checked per user, so other users cannot read or change it. The only things they can see are listed under <a href="#others">Rankings, friends and your profile</a>.</p>
+        <p>We never sell or share your training data, and we never use it for marketing, advertising or tracking.</p>
+      </section>
 
-    <h2>Subscriptions</h2>
-    <p>Weighted offers an auto-renewable subscription. Payments are processed by <strong>Apple</strong> through the App Store &mdash; we never see or store your payment details. To manage your subscription and restore Pro across reinstalls, the app uses <strong>RevenueCat</strong>, a subscription-management service. RevenueCat receives an app user ID and your purchase and transaction information for this app; it does <strong>not</strong> receive your training data. RevenueCat processes this under <a href="https://www.revenuecat.com/privacy/">RevenueCat&rsquo;s Privacy Policy</a>, and Apple handles billing under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s Privacy Policy</a>.</p>
-    <p>If you install Weighted after tapping an Apple Search Ads ad, the app asks Apple&rsquo;s AdServices framework for an attribution token and passes it to RevenueCat. The token says which ad campaign led to the install. It contains no advertising identifier and is not combined with data from other apps or websites, so no tracking permission is needed. We use it only to see which campaigns bring in subscribers.</p>
+      <section id="account">
+        <h2>Your account</h2>
+        <p>An account is optional. Choose “Continue without account” and none of your training data is stored on our servers. The anonymous usage data and crash reports described below still apply.</p>
+        <p>You do need an account to back up your log, keep it when you reinstall, and join Rankings. When you sign up we collect your email address and a username. If you use Sign in with Apple, we receive the email address or private relay address that Apple provides.</p>
+        <p>We use this to sign you in and to identify your account. Only your username is also used to show other users who you are. None of it is used for marketing, advertising or tracking. Supabase stores it for us and handles the sign-in.</p>
+      </section>
 
-    <h2>Analytics &amp; tracking</h2>
-    <p>Weighted collects a small amount of <strong>anonymous usage data</strong> so we can see how the app is used and where people get stuck. This is limited to a fixed list of events: opening the app or coming back to it, the steps of onboarding and which button you leave the last one with (including whether iOS allowed the reminder), signing up, choosing a username, logging in or continuing without an account (including whether it failed and why, as a short code such as &ldquo;network&rdquo;), requesting a password reset, logging your first set, starting a workout, adding an exercise, completing a workout, viewing the subscription screen, tapping subscribe, starting a trial, and completing a purchase. Each event carries only the app version, the platform, and simple non-personal details such as how many sets and new records a completed workout had or which plan was tapped. When you finish onboarding, that event also carries four of your answers: your goal, your experience level, the lift you chose to work on and how many days a week you train. Nothing you type, such as your email, username or password, is ever part of an event.</p>
-    <p>These events are sent to <strong>PostHog</strong>, a product-analytics service, on its <strong>European</strong> servers. The app does not use an analytics SDK and does not do autocapture, so nothing is collected beyond the events listed above. Events are tied to a <strong>random identifier generated on your device</strong>, not to your account, your email or your name. Your training data, bodyweight, personal records and photos are never sent to PostHog. We do not show advertising and we do not track you across other apps or websites. PostHog can work out an approximate place (country, city, postcode and coordinates) from the internet address of a request. From version 3.1.0 the app tells it not to. Older versions do not, so events from those versions carry such a place. The IP address itself is not stored with the event. PostHog processes this under <a href="https://posthog.com/privacy">PostHog&rsquo;s Privacy Policy</a>.</p>
+      <section id="others">
+        <h2>Rankings, friends and your profile</h2>
+        <p>This part applies only if you have an account. Other people must be signed in to Weighted to see any of it.</p>
+        <dl>
+          <div><dt>Username</dt><dd>Any user who searches for it</dd></div>
+          <div><dt>Weeks in a row you have trained</dt><dd>Shown in search results, in friend requests, on your profile page and, once you join, in Rankings</dd></div>
+          <div><dt>Profile photo</dt><dd>Friends always. Other people only if you switch it on</dd></div>
+          <div><dt>Weight class and ranked lifts</dt><dd>On your profile, friends only, which you can change to everyone or nobody. In Rankings, every user once you join</dd></div>
+          <div><dt>Number of workouts</dt><dd>The people who can see your profile details, unless you switch it off</dd></div>
+          <div><dt>Start date and ten most recent workouts</dt><dd>Nobody, until you turn them on</dd></div>
+          <div><dt>Workout names</dt><dd>Nobody</dd></div>
+        </dl>
 
-    <h2>Crash reports</h2>
-    <p>When the app crashes or hits an unexpected error, it sends a <strong>crash report</strong> so the problem can be found and fixed. This is the only thing that tells us an app on someone else&rsquo;s phone stopped working.</p>
-    <p>A report contains the error and where in the code it happened, the app version and build number, and the device model and iOS version. It does <strong>not</strong> contain your email, username, name, IP address or device name, and it never contains your training data, bodyweight, personal records or photos. Reports are handled by <strong>Sentry</strong>, a crash-reporting service, on its <strong>European</strong> servers, under <a href="https://sentry.io/privacy/">Sentry&rsquo;s Privacy Policy</a>. Unlike the analytics above, this one is an SDK inside the app, because a crash has to be caught as it happens.</p>
+        <h3>Rankings</h3>
+        <p>Rankings are off until you join. Once you do, other users see your username, your weight class, your weekly streak and your best result in each ranked lift. That result is a multiple of your bodyweight, with its date and whether you logged it live in the app. If you add a link to a video of a lift, they see the link too. The ring around your picture is shown unless you switch it off.</p>
+        <p>To work out the ranking we store the weight you lifted and your bodyweight. We do not show either of them to other users. You can leave at any time in Settings, and your lifts are then removed from Rankings.</p>
 
-    <h2>Data deletion</h2>
-    <p>You are in full control of your data. You can delete any workout from your history; its sets and records go with it, on every device. To permanently delete your account and all associated data, both on your device and on our servers, use <strong>Profile &rarr; Settings &rarr; your account card at the top &rarr; Delete account</strong> in the app. This also removes you from Rankings and from other people&rsquo;s friends lists. One thing is kept: if someone reported your account, the report stays, with the username and photo address you had at that moment, because otherwise deleting an account would erase a complaint about it. Deleting the app removes its on-device data.</p>
+        <h3>Friends</h3>
+        <p>You become friends when one person sends a request and the other accepts it. We store who sent the request and whether it was accepted.</p>
 
-    <h2>Children</h2>
-    <p>Weighted is not directed at children under 13 and does not knowingly collect data from them.</p>
+        <h3>Your profile</h3>
+        <p>You decide in Settings who can see your profile details. If you choose to share your recent workouts, people see the date, the number of sets and the duration of each one.</p>
 
-    <h2>Changes</h2>
-    <p>If this policy changes, we will update the date above and post the new version at this URL.</p>
+        <h3>Blocking and reporting</h3>
+        <p>You can block or report another user. We store who you blocked. A report contains the reason, who made it, and the username and photo address of the person reported, so that we can look into it.</p>
+      </section>
 
-    <h2>Contact</h2>
-    <p>Questions about this policy? Email <a href="mailto:support@weightedapp.com">support@weightedapp.com</a>.</p>
+      <section id="photos">
+        <h2>Photos</h2>
+        <p>The app opens your photo library only when you choose to pick an image, and it gets only the image you pick.</p>
+        <p>Your profile photo is uploaded to your account so that it follows you to a new phone. Supabase stores it in a folder tied to your user ID, and only you can change or remove it. The web address of that file is not guessable, but anyone who has it can open the photo. Treat your profile photo as something you have published. Deleting your account deletes the photo too.</p>
+        <p>Images you attach to your own exercises are never uploaded. They stay on your device.</p>
+      </section>
 
-    <footer>&copy; 2026 Ayden Bijl &middot; Weighted</footer>
+      <section id="subscription">
+        <h2>Subscription</h2>
+        <p>Weighted offers an auto-renewable subscription. Apple handles the payment through the App Store, and we never see or store your payment details.</p>
+        <p>We use RevenueCat to manage your subscription and to restore Pro after a reinstall. It receives an app user ID and your purchase and transaction information for this app. It does not receive your training data.</p>
+        <p>If you install Weighted after tapping an ad in Apple Search Ads, the app asks Apple for an attribution token (through its AdServices framework) and passes it to RevenueCat. The token says which ad campaign led to the install. It contains no advertising identifier and is not combined with data from other apps or websites, so no tracking permission is needed. We use it only to see which campaigns bring in subscribers.</p>
+      </section>
+
+      <section id="usage">
+        <h2>Usage data</h2>
+        <p>Weighted collects a small amount of anonymous usage data, so we can see how the app is used and where people get stuck. It is a fixed list of events:</p>
+        <ul>
+          <li>opening the app or coming back to it</li>
+          <li>the steps of onboarding, which button you leave the last one with, and whether iOS allowed the reminder</li>
+          <li>signing up, choosing a username, logging in or continuing without an account, and if that fails, why, as a short code such as “network”</li>
+          <li>requesting a password reset</li>
+          <li>starting a workout, adding an exercise, logging your first set and completing a workout</li>
+          <li>viewing the subscription screen, tapping subscribe, starting a trial and completing a purchase</li>
+        </ul>
+        <p>Each event carries only the app version, the platform, and simple details that are not personal, such as how many sets and new records a workout had or which plan was tapped. When you finish onboarding, the event also carries four of your answers: your goal, your experience level, the lift you chose to work on and how many days a week you train. Nothing you type, such as your email, username or password, is ever part of an event.</p>
+        <p>The events go to PostHog, a product analytics service, on its European servers. They are tied to a random identifier made on your device, and not to your account, email or name. PostHog never receives your training data, bodyweight, personal records or photos. The app does not use an analytics SDK or automatic capture, so nothing beyond this list is collected.</p>
+        <p>We do not show advertising, and we do not track you across other apps or websites.</p>
+
+        <h3>Approximate location</h3>
+        <p>PostHog can work out an approximate place (country, city, postcode and coordinates) from the internet address of a request. From version 3.1.0 the app tells it not to. Older versions do not, so events from those versions carry such a place. The IP address itself is not stored with the event.</p>
+      </section>
+
+      <section id="crashes">
+        <h2>Crash reports</h2>
+        <p>When the app crashes or hits an unexpected error, it sends a report so that we can find and fix the problem. Without it we would not know that the app stopped working on someone else’s phone.</p>
+        <p>A report contains the error, where in the code it happened, the app version and build number, the device model and the iOS version. It does not contain your email, username, name, IP address or device name, and never your training data, bodyweight, personal records or photos.</p>
+        <p>Sentry handles these reports on its European servers. This one does use an SDK inside the app, because a crash has to be caught as it happens.</p>
+      </section>
+
+      <section id="companies">
+        <h2>Companies we work with</h2>
+        <p>These companies handle data when you use Weighted, each under its own privacy policy.</p>
+        <dl>
+          <div><dt><a href="https://supabase.com/privacy">Supabase</a></dt><dd>Your account, the synced copy of your training data, your profile photo, friends and Rankings</dd></div>
+          <div><dt><a href="https://www.apple.com/legal/privacy/">Apple</a></dt><dd>Payment and billing, and the Apple Search Ads token</dd></div>
+          <div><dt><a href="https://www.revenuecat.com/privacy/">RevenueCat</a></dt><dd>An app user ID, your purchases and the Apple Search Ads token</dd></div>
+          <div><dt><a href="https://posthog.com/privacy">PostHog</a></dt><dd>Anonymous usage data, in Europe</dd></div>
+          <div><dt><a href="https://sentry.io/privacy/">Sentry</a></dt><dd>Crash reports, in Europe</dd></div>
+        </dl>
+      </section>
+
+      <section id="deletion">
+        <h2>Deleting your data</h2>
+        <p>You can delete any workout from your history. Its sets and records go with it, on every device.</p>
+        <p>To permanently delete your account and all associated data, on your device and on our servers, open Profile, then Settings, tap your account card at the top and choose Delete account. This also removes you from Rankings and from other people’s friends lists.</p>
+        <p>One thing is kept. If someone reported your account, that report stays, with the username and photo address you had at that moment. Otherwise deleting an account would erase a complaint about it.</p>
+        <p>Deleting the app removes the data it kept on your device.</p>
+      </section>
+
+      <section id="children">
+        <h2>Children</h2>
+        <p>Weighted is not directed at children under 13 and does not knowingly collect data from them.</p>
+      </section>
+
+      <section id="changes">
+        <h2>Changes and contact</h2>
+        <p>If this policy changes, we will post the new version on this page and update the date at the top.</p>
+        <p>Questions? Email <a href="mailto:support@weightedapp.com">support@weightedapp.com</a>.</p>
+      </section>
+
+      <footer>&copy; 2026 Ayden Bijl</footer>
+    </div>
   </main>
 </body>
 </html>

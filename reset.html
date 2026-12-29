@@ -3,82 +3,84 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Reset password — Weighted</title>
+  <title>Reset your password | Weighted</title>
   <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0e1113" />
+  <link rel="icon" href="logo.png" />
   <style>
-    :root {
-      --bg: #000000;
-      --card: #0c0c0e;
-      --text: #e6e6e6;
-      --muted: #9aa0a6;
-      --accent: #8fc9ff;
-      --line: #1c1c20;
-      --ok: #4cc38a;
-      --err: #E5484D;
-    }
+    :root { --ink: #0e1113; --paper: #f7f7f5; --chalk: #eef1f0; --mute: #5c5a55; --line: #dcdcd7; --field: #8a8882; --err: #b3261e; }
     * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
     body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       -webkit-font-smoothing: antialiased;
-      min-height: 100vh;
-      display: flex; align-items: center; justify-content: center;
     }
-    .wrap { width: 100%; max-width: 420px; margin: 0 auto; padding: 40px 22px; }
-    .brand {
-      display: inline-flex; align-items: center; justify-content: center;
-      width: 64px; height: 64px; border-radius: 15px;
-      background: #0c1318; border: 1px solid var(--line);
-      margin-bottom: 22px;
-    }
-    .brand img { width: 40px; height: 40px; object-fit: contain; }
-    h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.5px; }
-    p { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
-    label { display: block; font-size: 13px; color: var(--muted); margin: 14px 0 6px; }
+    .top { background: var(--ink); color: var(--chalk); }
+    .top__in, .page { max-width: 488px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+    .top__in { padding-top: 28px; padding-bottom: 32px; }
+    .word { display: inline-block; font-size: 27px; line-height: 1; font-weight: 700; letter-spacing: -0.03em; color: inherit; text-decoration: none; white-space: nowrap; }
+    .word svg { height: 0.74em; width: auto; margin-right: 0.035em; position: relative; top: 0.012em; }
+    .word:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+    h1 { margin: 40px 0 0; font-size: 36px; line-height: 1.1; font-weight: 700; letter-spacing: -0.03em; }
+    .page { padding-top: 32px; padding-bottom: 64px; }
+    p { margin: 0 0 16px; }
+    label { display: block; margin: 24px 0 8px; font-weight: 600; }
     input {
-      width: 100%; padding: 14px 14px; font-size: 16px;
-      background: var(--card); color: var(--text);
-      border: 1px solid var(--line); border-radius: 12px; outline: none;
+      display: block; width: 100%; height: 52px; padding: 0 16px;
+      font: inherit; color: var(--ink); background: #fff;
+      border: 1px solid var(--field); border-radius: 12px;
     }
-    input:focus { border-color: #2f3a44; }
+    input:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+    .hint { margin: 8px 0 0; color: var(--mute); font-size: 15px; }
     button {
-      width: 100%; margin-top: 20px; padding: 15px; font-size: 16px; font-weight: 700;
-      background: #cfd6dd; color: #000; border: none; border-radius: 14px; cursor: pointer;
+      width: 100%; min-height: 52px; margin-top: 32px; padding: 0 24px;
+      font: inherit; font-weight: 600; color: var(--chalk); background: var(--ink);
+      border: 0; border-radius: 26px; cursor: pointer;
     }
-    button:disabled { opacity: 0.5; cursor: default; }
-    .msg { font-size: 14px; margin-top: 14px; }
-    .msg.err { color: var(--err); }
-    .msg.ok { color: var(--ok); }
-    .hidden { display: none; }
+    button:disabled { opacity: 0.45; cursor: default; }
+    button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    .msg { margin: 16px 0 0; color: var(--err); min-height: 1.6em; }
+    [hidden] { display: none; }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <div class="brand"><img src="logo.png" alt="Weighted" /></div>
-    <h1>Reset your password</h1>
+  <header class="top">
+    <div class="top__in">
+      <a class="word" href="https://weightedapp.com" aria-label="Weighted"><svg viewBox="0 0 568 354" aria-hidden="true"><path fill="currentColor" d="M 141 0 L 147 0 L 152 4 L 159 26 L 171 86 L 178 142 L 185 163 L 198 124 L 198 113 L 208 77 L 223 36 L 229 29 L 236 26 L 366 26 L 372 38 L 388 117 L 395 138 L 401 182 L 405 173 L 412 117 L 431 25 L 440 1 L 471 0 L 502 10 L 534 14 L 564 23 L 567 39 L 555 83 L 545 142 L 491 345 L 483 353 L 328 353 L 287 207 L 280 192 L 240 337 L 234 350 L 229 353 L 91 353 L 75 350 L 70 341 L 21 135 L 10 104 L 9 77 L 0 39 L 0 26 L 10 20 L 60 16 L 140 1 Z"/></svg>eighted</a>
+      <h1>Reset your password</h1>
+    </div>
+  </header>
 
-    <div id="form-view">
+  <main class="page">
+    <form id="form-view" novalidate>
       <p>Choose a new password for your Weighted account.</p>
       <label for="pw">New password</label>
-      <input id="pw" type="password" autocomplete="new-password" placeholder="At least 8 characters" />
-      <label for="pw2">Confirm new password</label>
-      <input id="pw2" type="password" autocomplete="new-password" placeholder="Repeat password" />
-      <button id="save" disabled>Set new password</button>
-      <div id="msg" class="msg"></div>
+      <input id="pw" type="password" autocomplete="new-password" aria-describedby="hint" />
+      <p class="hint" id="hint">At least 10 characters, with letters and numbers.</p>
+      <label for="pw2">Repeat new password</label>
+      <input id="pw2" type="password" autocomplete="new-password" />
+      <button id="save" type="submit" disabled>Save password</button>
+      <p id="msg" class="msg" role="alert"></p>
+    </form>
+
+    <div id="done-view" role="status" hidden>
+      <p>Your password has been changed. Open Weighted and log in with your new password.</p>
     </div>
 
-    <div id="done-view" class="hidden">
-      <p style="color:var(--ok)">Your password has been updated. Open the Weighted app and log in with your new password.</p>
-    </div>
-
-    <div id="invalid-view" class="hidden">
-      <p style="color:var(--err)">This reset link is invalid or has expired. Request a new one from the app (Log in → Forgot password?).</p>
+    <div id="invalid-view" role="alert" hidden>
+      <p>This link has expired or was already used. Open Weighted, choose Log in, then Forgot password, and we will send you a new one.</p>
     </div>
   </main>
 
+  <script>
+    // Plain script, so it still runs when the module below cannot load its library.
+    window.resetTimer = setTimeout(function () {
+      document.getElementById('msg').textContent = 'This page did not load completely. Check your connection and open the link again.';
+    }, 10000);
+  </script>
   <script type="module">
     import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 
@@ -89,53 +91,65 @@
       auth: { detectSessionInUrl: true, flowType: 'implicit' },
     });
 
-    const formView = document.getElementById('form-view');
-    const doneView = document.getElementById('done-view');
-    const invalidView = document.getElementById('invalid-view');
-    const pw = document.getElementById('pw');
-    const pw2 = document.getElementById('pw2');
-    const saveBtn = document.getElementById('save');
-    const msg = document.getElementById('msg');
+    const $ = (id) => document.getElementById(id);
+    const views = [$('form-view'), $('done-view'), $('invalid-view')];
+    const saveBtn = $('save');
+    const msg = $('msg');
 
     function show(view) {
-      for (const v of [formView, doneView, invalidView]) v.classList.add('hidden');
-      view.classList.remove('hidden');
+      for (const v of views) v.hidden = v !== view;
     }
 
-    // The recovery token arrives in the URL hash; supabase-js parses it and establishes a
-    // short-lived session. If no session can be recovered, the link is invalid/expired.
-    let ready = false;
-    supabase.auth.onAuthStateChange((event, session) => {
-      if (session) ready = true;
-    });
+    // Same rule and same words as the app (`auth.errWeakPassword`, `auth.errLeakedPassword`).
+    const TOO_WEAK = 'Choose a stronger password (at least 10 characters, letters and numbers).';
+    const LEAKED = 'This password has appeared in a data leak. Choose a different one.';
 
-    (async () => {
-      // Give detectSessionInUrl a tick to parse the hash, then verify we have a session.
-      await new Promise((r) => setTimeout(r, 600));
-      const { data } = await supabase.auth.getSession();
-      if (data.session || ready) {
-        saveBtn.disabled = false;
-      } else {
-        show(invalidView);
+    function follows(text) {
+      return text.length >= 10 && /[a-z]/i.test(text) && /[0-9]/.test(text);
+    }
+
+    function explain(error) {
+      const reasons = Array.isArray(error.reasons) ? error.reasons : [];
+      if (error.code === 'weak_password') {
+        return reasons.includes('pwned') && !reasons.includes('length') && !reasons.includes('characters') ? LEAKED : TOO_WEAK;
       }
-    })();
+      if (error.code === 'same_password') return 'That is already your password. Choose a different one.';
+      if (error.name === 'AuthRetryableFetchError') return 'No connection. Check your internet and try again.';
+      return 'Something went wrong. Try again, or ask for a new link in the app.';
+    }
 
-    saveBtn.addEventListener('click', async () => {
+    // The link has died: nothing on this form can save it.
+    function linkIsDead(error) {
+      return error.name === 'AuthSessionMissingError' || ['session_not_found', 'session_expired', 'bad_jwt'].includes(error.code);
+    }
+
+    // getSession waits until supabase-js has read the recovery token from the URL.
+    const { data } = await supabase.auth.getSession();
+    clearTimeout(window.resetTimer);
+    msg.textContent = '';
+    if (data.session) saveBtn.disabled = false;
+    else show($('invalid-view'));
+
+    $('form-view').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (saveBtn.disabled) return;
       msg.textContent = '';
-      msg.className = 'msg';
-      const p1 = pw.value, p2 = pw2.value;
-      if (p1.length < 8) { msg.textContent = 'Password must be at least 8 characters.'; msg.classList.add('err'); return; }
-      if (p1 !== p2) { msg.textContent = 'Passwords do not match.'; msg.classList.add('err'); return; }
+      const password = $('pw').value;
+      if (!follows(password)) { msg.textContent = TOO_WEAK; return; }
+      if (password !== $('pw2').value) { msg.textContent = 'The passwords do not match.'; return; }
       saveBtn.disabled = true;
-      const { error } = await supabase.auth.updateUser({ password: p1 });
-      if (error) {
-        msg.textContent = error.message || 'Could not update password. The link may have expired.';
-        msg.classList.add('err');
+      try {
+        const { error } = await supabase.auth.updateUser({ password });
+        if (error) throw error;
+      } catch (error) {
+        if (linkIsDead(error)) { show($('invalid-view')); return; }
+        msg.textContent = explain(error);
         saveBtn.disabled = false;
         return;
       }
-      await supabase.auth.signOut();
-      show(doneView);
+      show($('done-view'));
+      // The password is saved; a failed sign-out only leaves this tab logged in.
+      supabase.auth.signOut().catch(() => {});
     });
   </script>
 </body>

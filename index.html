@@ -59,6 +59,7 @@
     dl div { display: grid; grid-template-columns: 2fr 3fr; gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); line-height: 1.45; }
     dt { font-weight: 600; }
     dd { margin: 0; }
+    dl + p { margin-top: 16px; }
 
     footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--mute); font-size: 15px; }
 
@@ -115,6 +116,8 @@
         <li><a href="#crashes">Crash reports</a></li>
         <li><a href="#companies">Companies we work with</a></li>
         <li><a href="#deletion">Deleting your data</a></li>
+        <li><a href="#keeping">How long we keep data</a></li>
+        <li><a href="#rights">Your rights</a></li>
         <li><a href="#children">Children</a></li>
         <li><a href="#changes">Changes and contact</a></li>
       </ol>
@@ -133,7 +136,7 @@
         <h2>Your account</h2>
         <p>An account is optional. Choose “Continue without account” and none of your training data is stored on our servers. The anonymous usage data and crash reports described below still apply.</p>
         <p>You do need an account to back up your log, keep it when you reinstall, and join Rankings. When you sign up we collect your email address and a username. If you use Sign in with Apple, we receive the email address or private relay address that Apple provides.</p>
-        <p>We use this to sign you in and to identify your account. Only your username is also used to show other users who you are. None of it is used for marketing, advertising or tracking. Supabase stores it for us and handles the sign-in.</p>
+        <p>We use this to sign you in and to identify your account. Only your username is also used to show other users who you are. None of it is used for marketing, advertising or tracking. Supabase stores it for us and handles the sign-in. If you ask to reset your password, the email is sent through Resend.</p>
       </section>
 
       <section id="others">
@@ -166,7 +169,7 @@
       <section id="photos">
         <h2>Photos</h2>
         <p>The app opens your photo library only when you choose to pick an image, and it gets only the image you pick.</p>
-        <p>Your profile photo is uploaded to your account so that it follows you to a new phone. Supabase stores it in a folder tied to your user ID, and only you can change or remove it. The web address of that file is not guessable, but anyone who has it can open the photo. Treat your profile photo as something you have published. Deleting your account deletes the photo too.</p>
+        <p>Your profile photo is uploaded to your account so that it follows you to a new phone. Supabase stores it in a folder tied to your user ID, and only you can change or remove it. The web address of that file is not guessable, but anyone who has it can open the photo. Treat your profile photo as something you have published. Deleting your account deletes the photo too. If you think a photo of yours was left behind, email us and we remove it.</p>
         <p>Images you attach to your own exercises are never uploaded. They stay on your device.</p>
       </section>
 
@@ -207,20 +210,57 @@
         <h2>Companies we work with</h2>
         <p>These companies handle data when you use Weighted, each under its own privacy policy.</p>
         <dl>
-          <div><dt><a href="https://supabase.com/privacy">Supabase</a></dt><dd>Your account, the synced copy of your training data, your profile photo, friends and Rankings</dd></div>
+          <div><dt><a href="https://supabase.com/privacy">Supabase</a></dt><dd>Your account, the synced copy of your training data, your profile photo, friends and Rankings, in the European Union</dd></div>
           <div><dt><a href="https://www.apple.com/legal/privacy/">Apple</a></dt><dd>Payment and billing, and the Apple Search Ads token</dd></div>
-          <div><dt><a href="https://www.revenuecat.com/privacy/">RevenueCat</a></dt><dd>An app user ID, your purchases and the Apple Search Ads token</dd></div>
+          <div><dt><a href="https://www.revenuecat.com/privacy/">RevenueCat</a></dt><dd>An app user ID, your purchases and the Apple Search Ads token, in the United States</dd></div>
           <div><dt><a href="https://posthog.com/privacy">PostHog</a></dt><dd>Anonymous usage data, in Europe</dd></div>
           <div><dt><a href="https://sentry.io/privacy/">Sentry</a></dt><dd>Crash reports, in Europe</dd></div>
+          <div><dt><a href="https://resend.com/legal/privacy-policy">Resend</a></dt><dd>Your email address and the account emails we send you, such as a password reset, in the United States</dd></div>
+          <div><dt><a href="https://www.zoho.com/privacy.html">Zoho</a></dt><dd>The emails you send to our support address</dd></div>
         </dl>
+        <p>For the data RevenueCat and Resend hold in the United States, their agreements use the standard contractual clauses approved by the European Commission. Email us if you want a copy.</p>
       </section>
 
       <section id="deletion">
         <h2>Deleting your data</h2>
-        <p>You can delete any workout from your history. Its sets and records go with it, on every device.</p>
-        <p>To permanently delete your account and all associated data, on your device and on our servers, open Profile, then Settings, tap your account card at the top and choose Delete account. This also removes you from Rankings and from other people’s friends lists.</p>
-        <p>One thing is kept. If someone reported your account, that report stays, with the username and photo address you had at that moment. Otherwise deleting an account would erase a complaint about it.</p>
+        <p>You can delete any workout from your history. Its sets and records go with it, on every device. If you have an account, a copy marked as deleted stays on our server until you delete the account, so that your other devices know it is gone.</p>
+        <p>To permanently delete your account, with the training data, profile, photo and friends stored under it, on your device and on our servers, open Profile, then Settings, tap your account card at the top and choose Delete account. This also removes you from Rankings and from other people’s friends lists.</p>
+        <p>Reports are kept on our servers. If someone reported your account, that report stays, with the username and photo address you had at that moment. Otherwise deleting an account would erase a complaint about it. A report you made yourself stays too, without the link to your account.</p>
+        <p>Copies in backups and your purchase record at RevenueCat last longer. <a href="#keeping">How long we keep data</a> says how long.</p>
         <p>Deleting the app removes the data it kept on your device.</p>
+      </section>
+
+      <section id="keeping">
+        <h2>How long we keep data</h2>
+        <dl>
+          <div><dt>Account, synced log, profile and friends</dt><dd>Until you delete your account</dd></div>
+          <div><dt>Backups of our database</dt><dd>Supabase keeps daily backups for 7 days. We also keep our 30 most recent copies ourselves, so a deleted account is usually gone from those after one to two months</dd></div>
+          <div><dt>Purchase record at RevenueCat</dt><dd>For as long as we use RevenueCat, or until you ask us to delete it. Ask before you delete your account, because afterwards we may not be able to find it</dd></div>
+          <div><dt>Usage data</dt><dd>One year. PostHog then deletes it in monthly batches, which can take about two months more</dd></div>
+          <div><dt>Crash reports</dt><dd>90 days at most</dd></div>
+          <div><dt>Account emails at Resend</dt><dd>30 days, and up to 7 more in its backups</dd></div>
+          <div><dt>Reports about a user</dt><dd>No fixed period. We need them to see whether a problem keeps coming back</dd></div>
+          <div><dt>Emails to support</dt><dd>No fixed period. Ask us and we delete them</dd></div>
+        </dl>
+      </section>
+
+      <section id="rights">
+        <h2>Your rights</h2>
+        <p>Ayden Bijl, in the Netherlands, is responsible for the data described here. For anything about your data, write to <a href="mailto:support@weightedapp.com">support@weightedapp.com</a>.</p>
+        <p>You can ask us to:</p>
+        <ul>
+          <li>show you the data we hold about you, and give you a copy you can take elsewhere</li>
+          <li>correct something that is wrong</li>
+          <li>delete your data, or limit what we do with it</li>
+          <li>stop using data where the reason is our own interest, as explained below</li>
+        </ul>
+        <p>Email us from the address of your account and we will answer within a month. It costs nothing. Usage data and crash reports carry no name, email or account, so we usually cannot tell which ones are yours.</p>
+        <p>If you think we handle your data badly, you can also complain to the data protection authority in your country. In the Netherlands that is the <a href="https://autoriteitpersoonsgegevens.nl/">Autoriteit Persoonsgegevens</a>.</p>
+
+        <h3>Why we are allowed to use it</h3>
+        <p>We need your account, your synced log and your subscription to give you the app you asked for. The same goes for friends, your profile and Rankings when you use them. For the rest we have a good reason of our own, which the law calls a legitimate interest: usage data and crash reports to find problems, the Apple Search Ads token to see which ads work, backups so that your log is not lost, reports to keep the app safe, and your emails so we can answer them.</p>
+        <p>You are never required to give us data. Without an email address and a username you cannot make an account, but you can still use the app without one.</p>
+        <p>No computer makes important decisions about you.</p>
       </section>
 
       <section id="children">
